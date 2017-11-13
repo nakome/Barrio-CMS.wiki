@@ -1,4 +1,3 @@
-# Shortcodes
 
 Una de las mejores formas a mi a parecer de junto a **Markdown** hacen que sea mas facil editar una pagina.
 
