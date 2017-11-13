@@ -9,5 +9,11 @@
 La mayoría de los sistemas de gestión de contenidos hacen uso de extensas bases de datos para mantener su contenido. Estas bases de datos a veces requieren un proceso de configuración confuso, aunque esto es a menudo oscurecido por las utilidades de instalación con un solo clic. Aunque pueden ser fáciles de configurar gracias a estas utilidades, los usuarios pueden experimentar dificultades al intentar modificar, editar o migrar su contenido. Todo lo que hace que su sitio "lo que es" está encerrado en una base de datos difícil de gestionar. Cualquier persona que ha intentado migrar su instalación de WordPress de un servidor a otro probablemente ha experimentado este dolor.
 
 
-[Instalando Barrio CMS](https://github.com/nakome/Barrio-CMS/wiki/Instalac%C3%ADon)
+ - [Instalando Barrio CMS](https://github.com/nakome/Barrio-CMS/wiki/Instalac%C3%ADon)
+ - [Archivos](https://github.com/nakome/Barrio-CMS/wiki/Archivos)
+ - [Crear Temas](https://github.com/nakome/Barrio-CMS/wiki/Crear-Temas)
+ - [Acciones](https://github.com/nakome/Barrio-CMS/wiki/Acciones)
+ - [Shortcodes](https://github.com/nakome/Barrio-CMS/wiki/Shortcodes)
+
+
 
