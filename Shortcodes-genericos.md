@@ -145,3 +145,5 @@
     // href = enlace
     {Icon type='facebook' href='//facebbok.com'}
 
+
+Mas info [aqui](http://cmsbarrio.org/es/blog/shortcodes-plantilla)
