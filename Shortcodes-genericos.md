@@ -6,7 +6,7 @@
 
 
     // src = enlace del iframe
-    // clase = clase css
+    // cls = clase css
     {Iframe src='monchovarela.es'}
 
 
@@ -15,12 +15,12 @@
 
 
     // id = id del video
-    // clase = clase css
+    // cls = clase css
     {Youtube id='GxEc46k46gg'}
 
 
     // id = id del video
-    // clase = clase css
+    // cls = clase css
     {Vimeo id='149129821'}
 
 
@@ -28,7 +28,7 @@
 
     // bg = color del fondo
     // color = color del texto
-    {Texto bg='blue' color='white'}Text aqui{/Texto}
+    {Text bg='blue' color='white'}Text aqui{/Text}
     
 
 ## Alerts
@@ -53,97 +53,95 @@
     // color = [primary|secondary|success|info|warning|danger|light|dark|link]
     // text = texto del boton
     // id =  id del boton (opcional)
-    // link = direcciÃ³n  (opcional)
-    {Btn color='dark' text='Link' link='//example.com'}
+    // href = dirección  (opcional)
+    {Btn color='dark' text='Link' href='//example.com'}
 
     // Ejemplo
-    {Btn color='primary' text='Primary' link='http://example.com'}
-    {Btn color='secondary' text='Secondary' link='http://example.com'}
-    {Btn color='success' text='Success' link='http://example.com'}
-    {Btn color='info' text='Info' link='http://example.com'}
-    {Btn color='warning' text='Warning' link='http://example.com'}
-    {Btn color='danger' text='Danger' link='http://example.com'}
-    {Btn color='light' text='Light' link='http://example.com'}
-    {Btn color='dark' text='Dark' link='http://example.com'}
-    {Btn color='link' text='Link' link='http://example.com'}
+    {Btn color='primary' text='Primary' href='http://example.com'}
+    {Btn color='secondary' text='Secondary' href='http://example.com'}
+    {Btn color='success' text='Success' href='http://example.com'}
+    {Btn color='info' text='Info' href='http://example.com'}
+    {Btn color='warning' text='Warning' href='http://example.com'}
+    {Btn color='danger' text='Danger' href='http://example.com'}
+    {Btn color='light' text='Light' href='http://example.com'}
+    {Btn color='dark' text='Dark' href='http://example.com'}
+    {Btn color='link' text='href' link='http://example.com'}
 
 
 
 ### Columnas
 
 
-    // clase = se le puede añadir cualquer classe
-    {Bloques}
+    // cls = se le puede añadir cualquer classe
+    {Blocks}
     // col = numero de columnas que al sumarse sean igual a 12
     // 4+4+4 o 3+3+3+3 o 6+6 o 8+4 o 4+8
-    {Bloque col='4'}
+    {Block col='4'}
     Labore ipsum ea dolor labore deserunt magna magna sit consequat magna eiusmod consequat.
-    {/Bloque}
-    {/Bloques}
+    {/Block}
+    {/Blocks}
 
 
 ### Barra de progreso
 
     // size = Tamaño de la barra
     // color = [success | info | warning | danger ]
-    // clase = otra clase
-    {Barra  size='25' color='success'}
-    {Barra  size='30' color='info'}
-    {Barra  size='40' color='warning'}
-    {Barra  size='60' color='danger' clase='mb-5'}
+    // cls = otra clase
+    {ProgressBar  size='25' color='success'}
+    {ProgressBar  size='30' color='info'}
+    {ProgressBar  size='40' color='warning'}
+    {ProgressBar  size='60' color='danger' cls='mb-5'}
 
 
 ## Servicios
 
-    {Bloques clase='mt-4'}
-    {Servicio
+    {Blocks cls='mt-4'}
+    {Service
         icon='heart'
-        clase='mb-5'
+        cls='mb-5'
     }
     ### Crafted With Love
     Lorem ipsum dolor sit amet, consectetur adipisicing.
-    {/Servicio}
-    {/Bloques}
+    {/Service}
+    {/Blocks}
 
 ## Cards
 
-    // Bloques para agrupar
+    // Blocks para agrupar
     // col = numero de columna que sume 12 en total en el bloque
     // title =  titulo
     // img = imagen
-    // clase = css class
-    {Bloques}
+    // cls = css class
+    {Blocks}
     {Card col='4' title='heart' img='{ url}/content/imagenes/sin-imagen.svg'}
-    bloques que sumen 12 en total
+    Blocks que sumen 12 en total
 
     {Btn color='primary' text='Primary' id='btn' link='//example.com'}
     {/Card}
-    {/Bloques}
+    {/Blocks}
 
 
 ## Acordeones
 
     // id = id del acordeon
-    {Acordeones id='acordeon'}
+    {Accordions id='acordeon'}
     // title = el titulo
-    // clase = la clase ( si es active el acordeon se expande)
-    {Acordeon clase='active' title='Acordeon uno'}
+    // cls = la clase ( si es active el acordeon se expande)
+    {Accordion cls='active' title='Acordeon uno'}
     Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus sit similique quidem, sint veniam amet nostrum facilis eius consectetur. Doloremque fuga, libero veritatis itaque nisi numquam earum. Ipsum explicabo, quasi.
-    {/Acordeon}
-    {Acordeon  title='Acordeon dos'}
+    {/Accordion}
+    {Accordion  title='Acordeon dos'}
     Lorem ipsum dolor sit amet, consectetur adipisicing elit. Hic quam quasi, officia nulla est possimus fugit nesciunt, dolores dolore eaque. Consequatur, ipsa. Voluptas, laborum voluptatum aliquid doloribus quos praesentium quod.
-    {/Acordeon}
-    {Acordeon  title='Acordeon tres'}
+    {/Accordion}
+    {Accordion  title='Acordeon tres'}
     Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vero aperiam nemo adipisci cumque qui vitae nihil. Consequatur quo explicabo dolore quas, autem, temporibus repellendus nostrum qui in necessitatibus optio, non.
-    {/Acordeon}
-    {/Acordeones}
+    {/Accordion}
+    {/Accordions}
 
 
 ## Iconos
 
     // type = nombre
-    // link = enlace
-    {Icono type='facebook' link='//facebbok.com'}
+    // href = enlace
+    {Icon type='facebook' href='//facebbok.com'}
 
-
-Mas info [aqui](http://cmsbarrio.org/es/blog/shortcodes-plantilla)
