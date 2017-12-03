@@ -25,6 +25,23 @@ Un simple grid responsive para tener columnas en el texto.
     {/Blocks}
 
 
+> **Nota:**  Puedes usar fondos en Blocks y Block con la variable bg
+
+    // bg debe ir sin http: o https: para que markdown no lo convierta
+    // puedes usar {url} para que se convierta en tu dirección de dominio
+    {Blocks type='scroll' bg='//cmsbarrio.org/content/imagenes/demos/1.jpg'}
+    // Podemos usera style,cls o bg para cambiar el aspecto 
+    {Block col='12' style='padding:4em; color:white;'}
+    // cambiamos el color de la cabecera
+    {Text color='yellow'}### Cabecera{/Text}
+    Texto de el bloque.
+    {/Block}
+
+
+
+
+
+
 ## Iframes
 
 
