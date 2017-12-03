@@ -109,7 +109,7 @@ Un simple grid responsive para tener columnas en el texto.
     {Btn color='danger' text='Danger' href='http://example.com'}
     {Btn color='light' text='Light' href='http://example.com'}
     {Btn color='dark' text='Dark' href='http://example.com'}
-    {Btn color='link' text='href' link='http://example.com'}
+    {Btn color='link' text='link' href='http://example.com'}
 
 
 
