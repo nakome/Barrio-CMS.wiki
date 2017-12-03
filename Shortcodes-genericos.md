@@ -8,6 +8,7 @@ Un simple grid responsive para tener columnas en el texto.
     // cls = clase css
     // style = estilos css
     // bg = por si quieres un fondo de color o imagen
+    // type = scroll o fixed
     // la url de la imagen no debe llevar http: o https:
     {Blocks}
         // en total los bloques sumaran 12 (4+4+4 = 12)
