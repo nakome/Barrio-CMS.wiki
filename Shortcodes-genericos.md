@@ -1,3 +1,29 @@
+> **Nota:** Todos los Shortcodes los puedes probar en el editor http://cmsbarrio.org/editor
+
+
+## Blocks & Block
+
+Un simple grid responsive para tener columnas en el texto.
+
+    // cls = clase css
+    // style = estilos css
+    // bg = por si quieres un fondo de color o imagen
+    // la url de la imagen no debe llevar http: o https:
+    {Blocks}
+        // en total los bloques sumaran 12 (4+4+4 = 12)
+        // combinaciones
+        // 12 - 8-4 - 6-6 4-4-4 - 3-3-3-3 
+
+        // col = numero de columna
+        // cls = clase css
+        // style = 'stylos css'
+        // bg = 'por si quieres un fondo de color o imagen '
+        // la url de la imagen no debe llevar http: o https:
+        {Block col='4'}Bloque de 4 {//Block}
+        {Block col='4'}Bloque de 4 {//Block}
+        {Block col='4'}Bloque de 4 {//Block}
+    {/Blocks}
+
 
 ## Iframes
 
@@ -144,6 +170,12 @@
     // type = nombre
     // href = enlace
     {Icon type='facebook' href='//facebbok.com'}
+
+
+
+
+
+
 
 
 Mas info [aqui](http://cmsbarrio.org/es/blog/shortcodes-plantilla)
